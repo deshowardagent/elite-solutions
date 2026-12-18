@@ -1,0 +1,2 @@
+Available hours,Hours already committed,Hours per project,Projects requested,Uncommitted hours,Whole new projects that fit,Extra hours needed
+120,80,8,6,=A2-B2,"=MAX(0,INT(E2/C2))","=MAX(0,D2*C2-E2)"

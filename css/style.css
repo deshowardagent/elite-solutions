@@ -1,5 +1,5 @@
 /* ===========================
-   ELITE BUSINESS SYSTEMS
+   ELITE SOLUTIONS
    Main Stylesheet
    =========================== */
 
@@ -1273,3 +1273,64 @@ ul { list-style: none; }
 .fees div { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 16px; padding:16px 0; border-bottom:1px solid var(--gray-200); }
 .fees dd { color:var(--navy-dark); font-weight:700; }
 .contact-email, .footer-contact a { overflow-wrap:anywhere; }
+
+/* Consulting examples and navigation */
+html { scroll-padding-top: 86px; }
+#pricing { scroll-margin-top: 0; }
+.skip { position:fixed; top:-80px; z-index:120; background:white; color:var(--navy); padding:12px; }
+.skip:focus { top:0; }
+:focus-visible { outline:3px solid #c37100; outline-offset:3px; }
+.logo-img { width:164px; height:auto; }
+.nav-links li a { white-space:nowrap; padding:10px; }
+.nav-links li:last-child a { color:white; background:var(--navy); }
+.hero { background:linear-gradient(118deg,#0d2040,#204779); min-height:0; }
+.hero-inner { display:grid; width:100%; grid-template-columns:1.18fr 1fr; align-items:center; gap:7%; padding:82px 24px; }
+.hero-text p,.page-header p,.footer-brand p,.footer-links li a,.footer-contact a,.footer-bottom p { color:#e1ebff; }
+.hero-actions .btn-primary { background:white; color:var(--navy); }
+.hero-actions .btn-primary:hover { background:#dfedff; }
+.capacity-card { background:#fff; color:var(--navy-dark); padding:clamp(22px,3vw,40px); border-radius:18px; box-shadow:0 16px 40px #08173140; }
+.capacity-card h2 { font-size:clamp(22px,2.15vw,30px); line-height:1.24; }
+.hours { margin:25px 0 9px; height:16px; border-radius:5px; overflow:hidden; background:#ace5d6; }
+.hours i { display:block; width:66.6667%; height:100%; background:#2c62ad; border-right:3px solid white; }
+.legend { display:flex; flex-wrap:wrap; justify-content:space-between; font-weight:600; font-size:14px; }
+.capacity-card p,.problems p { margin:18px 0; color:#394d68; }
+.capacity-card a,.problems a,.text-button,.hiw-step-content p a,.contact-card p a { color:#184e93; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+.problems { margin-top:40px; }
+.problems article { border-top:3px solid var(--steel); padding:23px 10px 0 0; }
+.problems h3 { font-size:21px; line-height:1.35; }
+details { border-bottom:1px solid var(--gray-200); }
+summary { cursor:pointer; font-size:17px; padding:19px 0; font-weight:650; color:var(--navy); }
+.planner,.brief { background:#f0f5fc; padding:clamp(16px,3vw,32px); margin:24px 0; border-radius:14px; }
+.policy-block .planner h3,.policy-block .brief h3 { margin-top:0; }
+.inputs { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.inputs label { font-size:14px; font-weight:600; }
+.inputs input { display:block; margin-top:5px; width:100%; min-width:0; font:inherit; font-size:17px; padding:10px; border:1px solid #7990af; border-radius:6px; color:var(--navy-dark); }
+.planner output { display:block; margin:22px 0 10px; padding:16px; border-radius:8px; color:white; background:var(--navy); font-weight:600; }
+.text-button { border:none; background:none; font-size:16px; cursor:pointer; padding:8px 0; }
+.contact-layout > *, .inputs > *, .footer-inner > * { min-width:0; }
+.policy-block a,.contact-card,.footer-contact { overflow-wrap:anywhere; }
+@media(max-width:1050px) {
+ .hero-inner { gap:30px; }
+ .nav-toggle { display:block; padding:8px; }
+ .nav-links { display:none; position:absolute; left:0; top:70px; right:0; background:white; flex-direction:column; padding:15px 24px; box-shadow:var(--shadow); max-height:calc(100dvh - 70px); overflow:auto; }
+ .nav-links.open { display:flex; }
+ .nav-links li,.nav-links li a { display:block; width:100%; }
+ .trust-divider { display:none; }
+ .trust-item { padding:12px 16px; }
+}
+@media(max-width:800px) {
+ .hero-inner { grid-template-columns:1fr; padding:48px 24px; }
+ .hero-text p { font-size:17px; margin-bottom:24px; }
+ .capacity-card { max-width:560px; }
+ .trust-item { width:50%; padding:10px 2px; text-align:center; }
+ .trust-item span { font-size:10px; }
+ .trust-item strong { font-size:19px; }
+ .contact-info { display:flex; flex-direction:column; }
+}
+@media(max-width:540px) {
+ .inputs { grid-template-columns:1fr; }
+ .hours-list li { flex-wrap:wrap; gap:4px 12px; }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+.footer-links h4,.footer-contact h4 { color:#bcd7ff; }
+.hiw-step-number { opacity:1; color:#386fa8; }
