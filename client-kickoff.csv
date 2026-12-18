@@ -1,0 +1,5 @@
+Stage,Owner,When,Action,Completion check,Status,Follow-up date
+Intake,Sales lead,Agreement signed,Record scope and client contact,Project owner assigned,Pending,
+Preparation,Project owner,Before scheduling,Review the intake and request missing details,Required information received,Pending,
+Scheduling,Project owner,After intake,Send kickoff invitation,Client confirms start date,Pending,
+Review,Team manager,Friday,Review open handoffs,Every delayed kickoff has an owner and a follow-up date,Pending,

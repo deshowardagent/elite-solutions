@@ -19,15 +19,3 @@ if (navToggle && navLinks) {
     link.addEventListener('click', () => navLinks.classList.remove('open'));
   });
 }
-
-// Contact form handling (Formspree or custom)
-const form = document.getElementById('contactForm');
-if (form) {
-  form.addEventListener('submit', async (e) => {
-    const btn = form.querySelector('button[type="submit"]');
-    btn.textContent = 'Sending...';
-    btn.disabled = true;
-    // Formspree handles submission; on success page redirect happens
-    // If using custom handler, add logic here
-  });
-}

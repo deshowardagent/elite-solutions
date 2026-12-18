@@ -1267,3 +1267,9 @@ ul { list-style: none; }
   .services-photo-break { height: 280px; }
 }
 
+
+#pricing { scroll-margin-top: 90px; }
+.fees { margin: 24px 0; }
+.fees div { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 16px; padding:16px 0; border-bottom:1px solid var(--gray-200); }
+.fees dd { color:var(--navy-dark); font-weight:700; }
+.contact-email, .footer-contact a { overflow-wrap:anywhere; }
