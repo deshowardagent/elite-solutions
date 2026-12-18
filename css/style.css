@@ -1334,3 +1334,24 @@ summary { cursor:pointer; font-size:17px; padding:19px 0; font-weight:650; color
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 .footer-links h4,.footer-contact h4 { color:#bcd7ff; }
 .hiw-step-number { opacity:1; color:#386fa8; }
+
+/* Booking, scope and service details */
+.hero-text .call-note { margin:18px 0 0; font-size:14px; line-height:1.55; }
+.call-note a,.page-header p a,.appointment p a,.overview a { text-decoration:underline; text-underline-offset:3px; }
+.overview { padding:28px 0; background:var(--gray-100); color:var(--navy); }
+.overview .container { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+.overview p { max-width:730px; }
+.overview a { font-weight:600; }
+.appointment { border-top:4px solid var(--steel); background:#f1f6fc; border-radius:12px; padding:clamp(18px,3vw,34px); margin-bottom:32px; }
+.appointment p,.appointment ol { color:#354965; margin:15px 0; }
+.appointment ol { padding-left:20px; }
+.appointment li { margin:9px 0; }
+.appointment .small { font-size:14px; margin-bottom:0; }
+.appointment .btn-primary { margin-top:6px; text-align:center; }
+.deliverables div { padding:12px 0; border-top:1px solid #dde5f0; }
+.deliverables dt { font-size:14px; font-weight:700; color:var(--navy); }
+.deliverables dd { color:var(--text-light); margin-top:3px; }
+.policy-block .notice { padding:20px; border-left:4px solid var(--steel); background:white; }
+.nav-links li:last-child a:hover,.nav-links li:last-child a:focus { background:#234e89; color:white; }
+@media(min-width:1051px) and (max-width:1160px) { .nav-links li a { padding:9px 7px; } .nav-links { gap:3px; } }
+@media(max-width:520px) { .appointment .btn-primary { width:100%; padding:13px 10px; } }

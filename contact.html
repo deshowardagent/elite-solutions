@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | Elite Solutions</title>
+  <title>Book a Call or Get Support | Elite Solutions</title>
   <meta name="description" content="Get in touch with Elite Solutions to request a consultation or ask about our services." />
-  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="stylesheet" href="css/style.css?v=3" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="canonical" href="https://elitesolutionconsulting.com/contact.html">
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
@@ -22,7 +22,7 @@
       <button class="nav-toggle" aria-label="Toggle menu" aria-controls="site-menu" aria-expanded="false">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
-      <ul class="nav-links" id="site-menu"><li><a href="index.html">Home</a></li><li><a href="services.html">Services &amp; Pricing</a></li><li><a href="examples.html">Work Examples</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="about.html">About &amp; FAQ</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul>
+      <ul class="nav-links" id="site-menu"><li><a href="index.html">Home</a></li><li><a href="services.html">Services &amp; Pricing</a></li><li><a href="examples.html">Work Examples</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="about.html">About &amp; FAQ</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li><li><a class="schedule" href="https://api.leadconnectorhq.com/widget/bookings/elite-solutions-b2b-consultation">Book a call</a></li></ul>
     </div>
   </nav>
   <main id="main">
@@ -31,8 +31,8 @@
   <section class="page-header">
     <div class="container">
       <div class="section-label light">Get in Touch</div>
-      <h1>Contact Us</h1>
-      <p>For support, questions, or to request a consultation — reach out and we'll get back to you promptly.</p>
+      <h1>Book a call or get support</h1>
+      <p>New to Elite Solutions? Start with a phone call. Already a client? <a href="#support">Go directly to service and billing support</a>.</p>
     </div>
   </section>
 
@@ -41,13 +41,21 @@
     <div class="container contact-layout">
 
       <div class="contact-form-wrap">
-        <h2>Contact Elite Solutions</h2>
-        <p>Secured Pockets LLC operates this service. Choose an option to open your email app or copy the address under Direct Contact.</p>
+        <div class="appointment" id="intro">
+          <div class="section-label">30 minutes &nbsp; / &nbsp; Phone &nbsp; / &nbsp; No charge</div>
+          <h2>Meet with Des Howard</h2>
+          <p>Pick a time and confirm your time zone in our GoHighLevel calendar. Des will call the number you enter. To prepare, choose one recurring problem and an example of what happens today.</p>
+          <ol><li>Describe where the work gets stuck and who is involved.</li><li>Discuss the change you want and how your team would measure it.</li><li>Decide whether a consulting engagement makes sense and what a written quote should cover.</li></ol>
+          <a class="btn-primary" href="https://api.leadconnectorhq.com/widget/bookings/elite-solutions-b2b-consultation">Choose a date and time</a>
+          <p>Confirm the appointment on the final screen. Booking a call creates no purchase obligation. Paid project work requires a separate agreement.</p>
+          <p class="small">Use the links in your appointment email to reschedule or cancel, or email us. See our <a href="privacy.html">privacy policy</a> for how we handle booking details.</p>
+        </div>
         <div class="policy-block">
-          <h3><a href="mailto:elite@securedpockets.com?subject=Consultation%20request&amp;body=Business%20name%3A%20%0D%0AProcess%20to%20improve%3A%20%0D%0ADesired%20deliverable%3A%20%0D%0AAvailability%20and%20time%20zone%3A%20">Request a consultation</a></h3>
+          <h3><a href="mailto:elite@securedpockets.com?subject=Consultation%20request&amp;body=Business%20name%3A%20%0D%0AProcess%20to%20improve%3A%20%0D%0ADesired%20deliverable%3A%20%0D%0AAvailability%20and%20time%20zone%3A%20">Prefer email?</a></h3>
           <p>Include your business name, the process you want to improve and your availability. A request does not reserve a time or create a charge.</p>
           <div class="brief"><h3>Example inquiry</h3><p>“We run a five-person design studio. Projects are getting stuck between signature and kickoff. We want a handoff checklist and a plan to test it. Could you send us the scope, timeline and total fee?”</p>
           <button class="text-button" type="button" hidden id="copy">Copy email address</button><span role="status" id="copied"></span></div>
+          <h2 id="support">Existing client support</h2>
           <h3><a href="mailto:elite@securedpockets.com?subject=Service%20support">Get help with a purchase</a></h3>
           <p>Tell us the service, purchase date and what is missing. For cancellation or billing questions, include the change you are requesting.</p>
           <h3><a href="mailto:elite@securedpockets.com?subject=Refund%20request">Request a refund</a></h3>
@@ -59,7 +67,7 @@
       <div class="contact-info">
         <div class="contact-card">
           <h3>Direct Contact</h3>
-          <p>Prefer to reach out directly? Email us at:</p>
+          <p>Secured Pockets LLC operates Elite Solutions. For questions or help finding a time, email us at</p>
           <a href="mailto:elite@securedpockets.com" class="contact-email">elite@securedpockets.com</a>
           <p class="contact-note">General inquiries receive a response within one business day.</p>
         </div>
@@ -117,6 +125,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=2"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
